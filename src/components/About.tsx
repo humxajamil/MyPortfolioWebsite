@@ -27,7 +27,7 @@ export function About() {
       aria-labelledby="about-heading"
       className="surface-light bg-[#F5F4F0] py-24 text-[#141413] md:py-32"
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div
           className={`grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16 reveal-up ${
             visible ? 'is-visible' : ''
@@ -50,7 +50,7 @@ export function About() {
 
           {/* Right Authentic Personal Story */}
           <div className="lg:col-span-8 lg:pl-8">
-            <div className="space-y-6 text-base leading-[1.75] text-[#2B2B28] md:text-[1.125rem] md:leading-[1.78]">
+            <div className="max-w-[75ch] space-y-6 text-base leading-[1.75] text-[#2B2B28] md:text-[1.125rem] md:leading-[1.78]">
               {siteConfig.aboutParagraphs.map((paragraph, index) => (
                 <p
                   key={index}

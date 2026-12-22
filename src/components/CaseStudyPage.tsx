@@ -37,7 +37,7 @@ export function CaseStudyPage({
 
       {/* Dark Editorial Header */}
       <header className="border-b border-[#262624] bg-[#080808] py-14 md:py-20">
-        <div className="mx-auto max-w-[1200px] px-6 md:px-10">
+        <div className="mx-auto max-w-[1600px] px-6 md:px-10">
           {/* Accessible Breadcrumb */}
           <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-2 text-xs text-[#A3A39D]">
             <a
@@ -122,7 +122,7 @@ export function CaseStudyPage({
 
       {/* Light Editorial Body */}
       <div className="surface-light bg-[#F5F4F0] py-16 text-[#141413] md:py-24">
-        <div className="mx-auto max-w-[1200px] space-y-14 px-6 md:px-10">
+        <div className="mx-auto max-w-[1600px] space-y-14 px-6 md:px-10">
           {/* Authenticity Notice */}
           <div className="border-y border-[#D6D4CC] py-5 text-sm text-[#575652]">
             <span className="font-semibold text-[#141413]">Transparency note: </span>
@@ -248,7 +248,7 @@ export function CaseStudyPage({
         aria-label="Case study pagination"
         className="border-t border-[#262624] bg-[#0C0C0C] py-14"
       >
-        <div className="mx-auto grid max-w-[1200px] grid-cols-1 gap-8 px-6 md:grid-cols-2 md:px-10">
+        <div className="mx-auto grid max-w-[1600px] grid-cols-1 gap-8 px-6 md:grid-cols-2 md:px-10">
           <button
             type="button"
             onClick={() => onOpenProject(prevProject.slug)}

@@ -15,7 +15,7 @@ export function Expertise() {
       aria-labelledby="expertise-heading"
       className="bg-[#0C0C0C] py-24 text-[#F4F3EF] md:py-32"
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div
           className={`flex flex-col justify-between gap-6 border-b border-[#262624] pb-10 lg:flex-row lg:items-end reveal-up ${
             visible ? 'is-visible' : ''

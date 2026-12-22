@@ -112,14 +112,14 @@ export function ContactSection() {
       aria-labelledby="contact-heading"
       className="bg-[#080808] py-24 text-[#F4F3EF] md:py-32"
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div
-          className={`grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16 reveal-up ${
+          className={`grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16 2xl:gap-20 reveal-up ${
             visible ? 'is-visible' : ''
           }`}
         >
           {/* Left Headline & Direct Channels */}
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 2xl:col-span-6">
             <p className="font-mono text-xs text-[#8B1E2D]">10. Contact</p>
             <h2
               id="contact-heading"
@@ -203,7 +203,7 @@ export function ContactSection() {
           </div>
 
           {/* Right Contact Form */}
-          <div className="lg:col-span-7">
+          <div className="lg:col-span-7 2xl:col-span-6">
             <form
               onSubmit={handleSubmit}
               noValidate

@@ -24,7 +24,7 @@ export function Hero({ onNavigateSection }: HeroProps) {
         }}
       />
 
-      <div className="relative mx-auto max-w-[1360px] px-6 pb-16 md:px-10 md:pb-24 lg:px-12">
+      <div className="relative mx-auto max-w-[1800px] px-6 pb-16 md:px-10 md:pb-24 lg:px-12">
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">
           {/* Left Typographic Column */}
           <div className="lg:col-span-8">

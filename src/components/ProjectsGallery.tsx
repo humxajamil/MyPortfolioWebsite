@@ -25,7 +25,7 @@ export function ProjectsGallery({ onOpenProject }: ProjectsGalleryProps) {
       aria-labelledby="projects-heading"
       className="bg-[#080808] py-24 text-[#F4F3EF] md:py-32"
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div
           className={`flex flex-col justify-between gap-8 border-b border-[#262624] pb-10 lg:flex-row lg:items-end reveal-up ${
             visible ? 'is-visible' : ''
@@ -75,7 +75,7 @@ export function ProjectsGallery({ onOpenProject }: ProjectsGalleryProps) {
         </div>
 
         {/* Asymmetric Editorial Grid */}
-        <div className="mt-12 grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2">
+        <div className="mt-12 grid grid-cols-1 gap-x-10 gap-y-16 md:grid-cols-2 2xl:grid-cols-3">
           {filtered.map((project, idx) => {
             const isFeatured = selectedCategory === 'All' && (idx === 0 || idx === 3);
             return (

@@ -35,7 +35,7 @@ export function InsightsSection({ onOpenArticle }: InsightsSectionProps) {
       aria-labelledby="insights-heading"
       className="surface-light bg-[#F5F4F0] py-24 text-[#141413] md:py-32"
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div
           className={`flex flex-col justify-between gap-6 border-b border-[#D6D4CC] pb-10 lg:flex-row lg:items-end reveal-up ${
             visible ? 'is-visible' : ''

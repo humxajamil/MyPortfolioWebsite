@@ -67,7 +67,7 @@ export function Navbar({ onNavigateHome, currentPath }: NavbarProps) {
             : 'border-b border-transparent bg-transparent'
         }`}
       >
-        <div className="mx-auto flex h-full max-w-[1360px] items-center justify-between gap-8 px-6 md:px-10 lg:px-12">
+        <div className="mx-auto flex h-full max-w-[1800px] items-center justify-between gap-8 px-6 md:px-10 lg:px-12">
           {/* Zone 1: Single clean wordmark */}
           <a
             href="/"

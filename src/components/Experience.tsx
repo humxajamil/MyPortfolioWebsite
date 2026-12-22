@@ -11,7 +11,7 @@ export function Experience() {
       aria-labelledby="experience-heading"
       className="surface-light bg-[#F5F4F0] py-24 text-[#141413] md:py-32"
     >
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div
           className={`grid grid-cols-1 gap-8 border-b border-[#D6D4CC] pb-10 lg:grid-cols-12 lg:items-end reveal-up ${
             visible ? 'is-visible' : ''

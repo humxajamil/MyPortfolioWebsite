@@ -22,7 +22,7 @@ export function Footer({ onNavigateHome }: FooterProps) {
 
   return (
     <footer className="border-t border-[#262624] bg-[#060606] py-16 text-[#A3A39D]">
-      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+      <div className="mx-auto max-w-[1800px] px-6 md:px-10 lg:px-12">
         <div className="grid grid-cols-1 gap-10 pb-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <a
