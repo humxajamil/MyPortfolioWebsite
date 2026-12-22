@@ -1,65 +1,76 @@
-import { PERSONAL_DETAILS } from '../data/portfolioData';
-import { Linkedin, Mail, ArrowUp } from 'lucide-react';
+import { siteConfig } from '../config/siteConfig';
 
-export default function Footer() {
-  const scrollToTop = () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
+interface FooterProps {
+  onNavigateHome: (sectionId?: string) => void;
+}
 
-  const currentYear = new Date().getFullYear();
+const footerLinks = [
+  { label: 'About', sectionId: 'about' },
+  { label: 'Expertise', sectionId: 'expertise' },
+  { label: 'Services', sectionId: 'services' },
+  { label: 'Projects', sectionId: 'projects' },
+  { label: 'Experience', sectionId: 'experience' },
+  { label: 'Certifications', sectionId: 'credentials' },
+  { label: 'Toolkit', sectionId: 'toolkit' },
+  { label: 'Philosophy', sectionId: 'philosophy' },
+  { label: 'Insights', sectionId: 'insights' },
+  { label: 'Contact', sectionId: 'contact' },
+];
+
+export function Footer({ onNavigateHome }: FooterProps) {
+  const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#080c14] border-t border-slate-800/80 py-12 text-slate-400 text-xs">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-slate-800/60">
-          <div>
-            <div className="text-base font-bold text-white tracking-tight">
-              {PERSONAL_DETAILS.name}
-            </div>
-            <div className="text-xs text-indigo-400 font-medium mt-0.5">
-              {PERSONAL_DETAILS.title}
-            </div>
-            <div className="text-xs text-slate-400 mt-1 font-mono">
-              {PERSONAL_DETAILS.headline}
-            </div>
+    <footer className="border-t border-[#262624] bg-[#060606] py-16 text-[#A3A39D]">
+      <div className="mx-auto max-w-[1360px] px-6 md:px-10 lg:px-12">
+        <div className="grid grid-cols-1 gap-10 pb-12 lg:grid-cols-12">
+          <div className="lg:col-span-5">
+            <a
+              href="/"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigateHome('home');
+              }}
+              className="font-display text-2xl font-bold tracking-tight text-[#F4F3EF]"
+            >
+              {siteConfig.brandName}
+            </a>
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-[#A3A39D]">
+              {siteConfig.fullName} — {siteConfig.role} based in {siteConfig.location}.
+            </p>
+            <p className="mt-2 font-mono text-xs text-[#A3A39D]">
+              {siteConfig.websiteUrl.replace(/^https?:\/\//, '')}
+            </p>
           </div>
 
-          <div className="flex flex-wrap items-center gap-6">
-            <a
-              href={PERSONAL_DETAILS.linkedIn}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2 hover:text-white transition-colors"
-            >
-              <Linkedin className="w-4 h-4 text-sky-400" />
-              <span>LinkedIn Profile</span>
-            </a>
-
-            <a
-              href={`mailto:${PERSONAL_DETAILS.email}`}
-              className="flex items-center gap-2 hover:text-white transition-colors"
-            >
-              <Mail className="w-4 h-4 text-indigo-400" />
-              <span>{PERSONAL_DETAILS.email}</span>
-            </a>
-
-            <button
-              onClick={scrollToTop}
-              className="flex items-center gap-1.5 p-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-slate-700 text-slate-300 hover:text-white transition-colors cursor-pointer"
-              aria-label="Back to top"
-            >
-              <ArrowUp className="w-4 h-4" />
-              <span className="text-[11px]">Back to top</span>
-            </button>
+          <div className="grid grid-cols-2 gap-x-8 gap-y-2.5 sm:grid-cols-3 lg:col-span-7">
+            {footerLinks.map((link) => (
+              <a
+                key={link.sectionId}
+                href={`/#${link.sectionId}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateHome(link.sectionId);
+                }}
+                className="text-sm text-[#A3A39D] transition-colors hover:text-[#F4F3EF]"
+              >
+                {link.label}
+              </a>
+            ))}
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
-          <div>
-            © {currentYear} {PERSONAL_DETAILS.name}. All rights reserved.
-          </div>
-          <div className="text-slate-400 text-center sm:text-right">
-            Personal Portfolio · Digital Advertising Specialist · Lahore, Pakistan
+        <div className="flex flex-col items-start justify-between gap-4 border-t border-[#262624] pt-8 text-xs sm:flex-row sm:items-center">
+          <p>
+            &copy; {year} {siteConfig.fullName}. All rights reserved.
+          </p>
+          <div className="flex flex-wrap items-center gap-5 font-mono text-[11px]">
+            <a href="/sitemap.xml" className="hover:text-[#F4F3EF]">
+              sitemap.xml
+            </a>
+            <a href="/robots.txt" className="hover:text-[#F4F3EF]">
+              robots.txt
+            </a>
           </div>
         </div>
       </div>

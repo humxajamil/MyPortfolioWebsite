@@ -1,197 +1,112 @@
-import { ArrowDown, Mail, ExternalLink, Sparkles, Layers, Target, TrendingUp, CheckCircle2 } from 'lucide-react';
-import { PERSONAL_DETAILS } from '../data/portfolioData';
+import { ArrowDownRight, ArrowUpRight } from 'lucide-react';
+import { siteConfig } from '../config/siteConfig';
+import { PortraitImage } from './PortraitImage';
 
 interface HeroProps {
-  onViewProjects: () => void;
-  onWorkTogether: () => void;
+  onNavigateSection: (sectionId: string) => void;
 }
 
-export default function Hero({ onViewProjects, onWorkTogether }: HeroProps) {
+export function Hero({ onNavigateSection }: HeroProps) {
   return (
-    <section className="relative pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden border-b border-slate-800/60">
-      {/* Background ambient glow highlights */}
-      <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[350px] bg-indigo-900/15 blur-[120px] pointer-events-none rounded-full" />
-      <div className="absolute top-1/3 -left-48 w-[400px] h-[300px] bg-blue-900/10 blur-[100px] pointer-events-none rounded-full" />
+    <section
+      id="home"
+      aria-label="Introduction"
+      className="relative overflow-hidden bg-[#080808] pt-24 text-[#F4F3EF] md:pt-28"
+    >
+      {/* Subtle architectural hairline coordinate background */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.045]"
+        aria-hidden="true"
+        style={{
+          backgroundImage:
+            'linear-gradient(to right, #F4F3EF 1px, transparent 1px), linear-gradient(to bottom, #F4F3EF 1px, transparent 1px)',
+          backgroundSize: '96px 96px',
+        }}
+      />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
-          {/* Left Column: Typographic Hierarchy */}
-          <div className="lg:col-span-7 flex flex-col items-start text-left">
-            {/* Kicker with typographic separator */}
-            <div className="flex items-center gap-2 text-xs font-semibold tracking-wider text-indigo-400 uppercase mb-4">
-              <span>{PERSONAL_DETAILS.title}</span>
-              <span aria-hidden="true" className="text-slate-600">·</span>
-              <span className="text-slate-400">{PERSONAL_DETAILS.location}</span>
-            </div>
-
-            {/* Display Headline */}
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-[1.15] mb-5 font-display text-balance">
-              {PERSONAL_DETAILS.heroHeadline}
-            </h1>
-
-            {/* Professional Headline Badges */}
-            <div className="flex flex-wrap items-center gap-2.5 text-xs font-medium text-slate-300 mb-6">
-              <span className="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60 text-slate-200">
-                Meta Ads
-              </span>
-              <span className="text-slate-600">/</span>
-              <span className="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60 text-slate-200">
-                Google Ads
-              </span>
-              <span className="text-slate-600">/</span>
-              <span className="px-2.5 py-1 rounded bg-slate-800/80 border border-slate-700/60 text-slate-200">
-                TikTok Ads
-              </span>
-            </div>
-
-            {/* Introduction Copy */}
-            <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mb-8">
-              {PERSONAL_DETAILS.intro}
+      <div className="relative mx-auto max-w-[1360px] px-6 pb-16 md:px-10 md:pb-24 lg:px-12">
+        <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-12 lg:items-center lg:gap-14">
+          {/* Left Typographic Column */}
+          <div className="lg:col-span-8">
+            <p className="hero-enter font-mono text-xs tracking-wide text-[#8B1E2D]">
+              Growth &amp; Performance Marketing
             </p>
 
-            {/* Dual CTAs */}
-            <div className="flex flex-wrap items-center gap-4 w-full sm:w-auto">
-              <button
-                onClick={onViewProjects}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 rounded-xl transition-all shadow-lg shadow-indigo-600/20 cursor-pointer"
-              >
-                <span>View My Projects</span>
-                <ArrowDown className="w-4 h-4" />
-              </button>
+            <h1 className="hero-enter-delay-1 mt-6 max-w-4xl font-display text-[clamp(2.4rem,5.2vw,4.65rem)] font-semibold leading-[1.03] tracking-[-0.03em] text-[#F4F3EF]">
+              Turning Marketing Intelligence Into Sustainable Business Growth.
+            </h1>
 
-              <button
-                onClick={onWorkTogether}
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 text-sm font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 hover:border-slate-600 rounded-xl transition-all cursor-pointer"
-              >
-                <span>Let's Work Together</span>
-                <Mail className="w-4 h-4 text-indigo-400" />
-              </button>
+            <p className="hero-enter-delay-2 mt-7 max-w-2xl text-base leading-[1.7] text-[#A3A39D] md:text-lg">
+              I explore the intersection of performance marketing, digital strategy,
+              analytics and technology to develop smarter approaches to business growth.
+            </p>
+
+            {/* Primary Identity Lockup */}
+            <div className="hero-enter-delay-2 mt-10 flex flex-col gap-1.5 border-t border-[#262624] pt-6 sm:flex-row sm:items-baseline sm:gap-4">
+              <span className="font-display text-lg font-semibold tracking-tight text-[#F4F3EF]">
+                {siteConfig.fullName}
+              </span>
+              <span className="hidden text-[#A3A39D] sm:inline" aria-hidden="true">
+                ·
+              </span>
+              <span className="text-sm text-[#A3A39D]">{siteConfig.role}</span>
             </div>
 
-            {/* Quick credentials / Trust line */}
-            <div className="mt-8 pt-6 border-t border-slate-800/80 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-slate-400">
-              <div className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-3.5 h-3.5 text-indigo-400" />
-                <span>Audience Targeting & Funnels</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-3.5 h-3.5 text-indigo-400" />
-                <span>Creative Strategy & Hook Design</span>
-              </div>
-              <div className="flex items-center gap-1.5">
-                <CheckCircle2 className="w-3.5 h-3.5 text-indigo-400" />
-                <span>Budget Efficiency & Diagnostics</span>
-              </div>
+            <p className="hero-enter-delay-3 mt-2 font-mono text-xs leading-relaxed text-[#A3A39D]">
+              {siteConfig.expertiseLine}
+            </p>
+
+            {/* Single primary CTA + restrained secondary link */}
+            <div className="hero-enter-delay-3 mt-10 flex flex-wrap items-center gap-4">
+              <a
+                href="#projects"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateSection('projects');
+                }}
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-sm bg-[#8B1E2D] px-7 py-3 text-sm font-semibold text-[#080808] transition-colors duration-200 hover:bg-[#A63846] whitespace-nowrap shrink-0"
+              >
+                Explore My Work
+                <ArrowDownRight className="h-4 w-4" />
+              </a>
+
+              <a
+                href="#contact"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateSection('contact');
+                }}
+                className="inline-flex min-h-[48px] items-center gap-2 rounded-sm border border-[#262624] bg-transparent px-7 py-3 text-sm font-medium text-[#F4F3EF] transition-colors duration-200 hover:border-[#8B1E2D] hover:text-[#8B1E2D] whitespace-nowrap shrink-0"
+              >
+                Let&apos;s Connect
+                <ArrowUpRight className="h-4 w-4" />
+              </a>
             </div>
           </div>
 
-          {/* Right Column: Profile & Advertising Architecture Mockup */}
-          <div className="lg:col-span-5 flex flex-col items-center">
-            <div className="relative w-full max-w-md mx-auto">
-              {/* Outer Decorative Gradient Frame */}
-              <div className="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-indigo-500/20 via-blue-500/10 to-purple-500/20 blur-md" />
-
-              <div className="relative bg-[#0e1424] border border-slate-800 rounded-2xl p-4 sm:p-5 shadow-2xl overflow-hidden">
-                {/* Profile Image Frame */}
-                <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-900 border border-slate-700/60 group">
-                  <img
-                    src={PERSONAL_DETAILS.profileImage}
-                    alt="Muhammad Hamza - Digital Advertising Specialist"
-                    referrerPolicy="no-referrer"
-                    className="w-full h-full object-cover object-top grayscale transition-transform duration-500 group-hover:scale-102"
-                  />
-
-                  {/* Gentle gradient scrim at bottom */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0e1424] via-transparent to-transparent opacity-80" />
-
-                  {/* Floating Identity Overlay on Image */}
-                  <div className="absolute bottom-3 left-3 right-3 p-3 bg-slate-900/90 backdrop-blur-md border border-slate-700/70 rounded-lg">
-                    <div className="flex items-center justify-between">
-                      <div>
-                        <div className="text-sm font-bold text-white tracking-tight">
-                          {PERSONAL_DETAILS.name}
-                        </div>
-                        <div className="text-xs text-indigo-400 font-medium">
-                          Digital Advertising Specialist
-                        </div>
-                      </div>
-                      <div className="text-[11px] font-mono text-slate-400 text-right">
-                        Lahore, PK
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="mt-3.5 h-[16px]" aria-hidden="true" />
-
-                {/* Mini Platform Strategy Indicator */}
-                <div className="mt-4 pt-4 border-t border-slate-800 grid grid-cols-3 gap-2 text-center">
-                  <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
-                    <div className="text-[10px] text-slate-400 uppercase font-mono">Platform</div>
-                    <div className="text-xs font-semibold text-blue-400 mt-0.5">Meta Ads</div>
-                  </div>
-                  <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
-                    <div className="text-[10px] text-slate-400 uppercase font-mono">Platform</div>
-                    <div className="text-xs font-semibold text-cyan-400 mt-0.5">Google Ads</div>
-                  </div>
-                  <div className="p-2 rounded-lg bg-slate-900/80 border border-slate-800">
-                    <div className="text-[10px] text-slate-400 uppercase font-mono">Platform</div>
-                    <div className="text-xs font-semibold text-purple-400 mt-0.5">TikTok Ads</div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          {/* Right Architectural Portrait Column */}
+          <div className="hero-enter-delay-2 mx-auto w-full max-w-[340px] lg:col-span-4 lg:ml-auto lg:mr-0 lg:max-w-none">
+            <PortraitImage variant="hero" />
           </div>
         </div>
 
-        {/* 4 Full-Width Key Pillars Strip Below Hero Split */}
-        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-          <div className="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-indigo-500/10 text-indigo-400 shrink-0">
-              <Target className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="text-sm font-semibold text-white">Audience Targeting</div>
-              <div className="text-xs text-slate-400 mt-0.5">
-                Precision demographic, interest, and intent-based mapping.
-              </div>
-            </div>
+        {/* Clean full-width metadata baseline below split */}
+        <div className="mt-14 grid grid-cols-2 gap-6 border-t border-[#262624] pt-7 md:mt-20 md:grid-cols-4 md:gap-8">
+          <div>
+            <p className="text-xs text-[#A3A39D]">Base</p>
+            <p className="mt-1 text-sm font-medium text-[#F4F3EF]">{siteConfig.location}</p>
           </div>
-
-          <div className="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-blue-500/10 text-blue-400 shrink-0">
-              <Layers className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="text-sm font-semibold text-white">Campaign Architecture</div>
-              <div className="text-xs text-slate-400 mt-0.5">
-                Structured TOFU, MOFU, and BOFU full-funnel systems.
-              </div>
-            </div>
+          <div>
+            <p className="text-xs text-[#A3A39D]">Focus</p>
+            <p className="mt-1 text-sm font-medium text-[#F4F3EF]">Paid Media &amp; SEO</p>
           </div>
-
-          <div className="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-purple-500/10 text-purple-400 shrink-0">
-              <Sparkles className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="text-sm font-semibold text-white">Ad Creative Strategy</div>
-              <div className="text-xs text-slate-400 mt-0.5">
-                Hook-first video concepts, carousels, and high-CTR copy.
-              </div>
-            </div>
+          <div>
+            <p className="text-xs text-[#A3A39D]">Discipline</p>
+            <p className="mt-1 text-sm font-medium text-[#F4F3EF]">Analytics &amp; CRO</p>
           </div>
-
-          <div className="p-4 rounded-xl bg-slate-900/50 border border-slate-800/80 flex items-start gap-3">
-            <div className="p-2 rounded-lg bg-cyan-500/10 text-cyan-400 shrink-0">
-              <TrendingUp className="w-5 h-5" />
-            </div>
-            <div>
-              <div className="text-sm font-semibold text-white">Budget & Diagnostics</div>
-              <div className="text-xs text-slate-400 mt-0.5">
-                Waste elimination, negative keywords, and scaling metrics.
-              </div>
-            </div>
+          <div>
+            <p className="text-xs text-[#A3A39D]">Workflows</p>
+            <p className="mt-1 text-sm font-medium text-[#F4F3EF]">AI Marketing Automation</p>
           </div>
         </div>
       </div>

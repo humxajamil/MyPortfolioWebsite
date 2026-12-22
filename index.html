@@ -3,62 +3,91 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Muhammad Hamza | Digital Advertising Specialist — Meta, Google & TikTok Ads</title>
+    <title>Muhammad Hamza – Growth & Performance Marketing Portfolio</title>
     <meta
       name="description"
-      content="Personal portfolio of Muhammad Hamza, Digital Advertising Specialist based in Lahore, Pakistan. Strategic paid advertising across Meta Ads, Google Ads, and TikTok Ads."
+      content="Portfolio of Muhammad Hamza, a growth and performance marketing professional in Lahore, Pakistan focused on Google Ads, Meta Ads, SEO, analytics, CRO, and AI automation."
     />
-    <meta property="og:type" content="profile" />
-    <meta property="og:title" content="Muhammad Hamza | Digital Advertising Specialist" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Muhammad Hamza" />
+    <link rel="canonical" href="https://humxajamil.me/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="M HAMZA." />
+    <meta property="og:url" content="https://humxajamil.me/" />
+    <meta property="og:title" content="Muhammad Hamza – Growth & Performance Marketing Portfolio" />
     <meta
       property="og:description"
-      content="Strategic paid advertising across Meta Ads, Google Ads, and TikTok Ads. Portfolio demonstrations and campaign architecture."
+      content="Explore strategic case studies, marketing frameworks, and technical background across Google Ads, Meta Ads, SEO, analytics, conversion optimization, and AI workflows."
     />
-    <meta property="og:site_name" content="Muhammad Hamza Portfolio" />
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:title" content="Muhammad Hamza | Digital Advertising Specialist" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Muhammad Hamza – Growth & Performance Marketing Portfolio" />
     <meta
-      property="twitter:description"
-      content="Strategic paid advertising across Meta Ads, Google Ads, and TikTok Ads. Portfolio demonstrations and campaign architecture."
+      name="twitter:description"
+      content="Growth and performance marketing portfolio covering paid acquisition, SEO, analytics, conversion optimization, and AI marketing automation."
     />
+
+    <!--
+      Analytics & Verification Integration Placeholders (Configure before launch):
+      - Google Search Console: <meta name="google-site-verification" content="YOUR_GSC_VERIFICATION_TOKEN" />
+      - Google Analytics 4 / Google Tag Manager: Configure IDs in src/config/siteConfig.ts
+    -->
+
+    <!-- Fonts: Bricolage Grotesque (Display), Manrope (Body), IBM Plex Mono (Index/Data) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <script type="application/ld+json">
+
+    <!-- Static baseline JSON-LD structured data (enhanced dynamically per route) -->
+    <script type="application/ld+json" id="ld-json-static">
       {
         "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Muhammad Hamza",
-        "jobTitle": "Digital Advertising Specialist",
-        "description": "Digital Advertising Specialist focused on helping businesses reach the right audience through strategic paid advertising across Meta Ads, Google Ads, and TikTok Ads.",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Lahore",
-          "addressCountry": "Pakistan"
-        },
-        "email": "hamzaiworks289@gmail.com",
-        "telephone": "+923091947695",
-        "sameAs": ["https://linkedin.com/in/muhammadhumxa"],
-        "knowsAbout": [
-          "Meta Ads",
-          "Facebook Ads",
-          "Instagram Ads",
-          "Google Ads",
-          "Google Search Ads",
-          "TikTok Ads",
-          "Digital Advertising Campaign Strategy",
-          "Ad Creative Strategy",
-          "Audience Research and Targeting",
-          "Campaign Budget Optimization"
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://humxajamil.me/#person",
+            "name": "Muhammad Hamza",
+            "alternateName": "M HAMZA.",
+            "jobTitle": "Growth & Performance Marketing Professional",
+            "url": "https://humxajamil.me/",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Lahore",
+              "addressCountry": "PK"
+            },
+            "knowsAbout": [
+              "Growth Marketing",
+              "Performance Marketing",
+              "Google Ads",
+              "Meta Ads",
+              "Search Engine Optimization",
+              "Marketing Analytics",
+              "Conversion Rate Optimization",
+              "AI Marketing Automation"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://humxajamil.me/#website",
+            "url": "https://humxajamil.me/",
+            "name": "M HAMZA.",
+            "description": "Growth & Performance Marketing portfolio of Muhammad Hamza.",
+            "publisher": {
+              "@id": "https://humxajamil.me/#person"
+            }
+          }
         ]
       }
     </script>
   </head>
-  <body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-indigo-600/30 selection:text-indigo-200">
+  <body class="bg-[#080808] text-[#F4F3EF] antialiased selection:bg-[#8B1E2D] selection:text-[#080808]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
